@@ -1,1 +1,1 @@
-# alura-challenge3-TelecomX-parte2
+# Challenge Telecom X: análisis de evasión de clientes - Parte 2
